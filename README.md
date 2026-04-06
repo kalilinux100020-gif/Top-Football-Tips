@@ -181,7 +181,7 @@
 </main>
 
 <footer>
-    <p>&copy; 2026 TOP FOOTBALL TIPS TERMINAL. ALL RIGHTS RESERVED.</p>
+    <p>&copy; 2026 TACTICAL FOOTBALL TIPS TERMINAL. ALL RIGHTS RESERVED.</p>
 </footer>
 
 </body>
